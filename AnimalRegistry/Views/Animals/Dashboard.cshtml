@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "System Statistics";
+}
+
+<div class="container mt-4">
+    <h2>
+        <svg xmlns="http://www.w3.org/2000/svg" width="32px" height="32px" viewBox="0 -960 960 960" fill="#212529"><path d="M120-160v-520l160 120 200-280 200 160h160v520H120Zm200-120 160-220 280 218v-318H652L496-725 298-447l-98-73v144l120 96Z" /></svg>
+
+        Statistics 
+    </h2>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-dark text-white">Number of animals by status</div>
+                <ul class="list-group list-group-flush">
+                    @foreach (var item in ViewBag.StatusStats)
+                    {
+                        <li class="list-group-item d-flex justify-content-between">
+                            @item.Name <strong>@item.Count</strong>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header animal-blue text-white">Genre Popularity (Approved)</div>
+                <ul class="list-group list-group-flush">
+                    @foreach (var item in ViewBag.SpeciesStats)
+                    {
+                        <li class="list-group-item d-flex justify-content-between">
+                            @item.Species <span class="badge animal-blue">@item.Count szt.</span>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 p-3 bg-light border rounded">
+        <strong>Total number of records in the database:</strong> @ViewData["TotalCount"]
+    </div>
+</div>

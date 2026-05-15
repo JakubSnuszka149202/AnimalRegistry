@@ -1,0 +1,297 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\AnimalRegistry.bundle.scp.css",
+      "PackagePath": "staticwebassets\\AnimalRegistry.3q53u1l5kq.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\img\\bg-index.png",
+      "PackagePath": "staticwebassets\\img\\bg-index.png"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\img\\logo.png",
+      "PackagePath": "staticwebassets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\uploads\\35bbcec9-c47a-4a72-ab8a-4671bfc76acd_Uczenie_maszynowe_knn.pdf",
+      "PackagePath": "staticwebassets\\uploads\\35bbcec9-c47a-4a72-ab8a-4671bfc76acd_Uczenie_maszynowe_knn.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\uploads\\51891b4d-d78f-49ee-9026-d9c29a4f472b_Protokol-urodzenia-zwierzat (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\51891b4d-d78f-49ee-9026-d9c29a4f472b_Protokol-urodzenia-zwierzat (1).pdf"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\uploads\\7ab16844-7275-4709-a641-3fd430fd0041_Protokol-urodzenia-zwierzat (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\7ab16844-7275-4709-a641-3fd430fd0041_Protokol-urodzenia-zwierzat (1).pdf"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\uploads\\934f3c67-d265-4cac-8a0f-07bf68e15d22_Uczenie_maszynowe_wpr 2.pdf",
+      "PackagePath": "staticwebassets\\uploads\\934f3c67-d265-4cac-8a0f-07bf68e15d22_Uczenie_maszynowe_wpr 2.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\wwwroot\\uploads\\a7298e04-596f-4259-9280-0507be125715_podziękowanie.pdf",
+      "PackagePath": "staticwebassets\\uploads\\a7298e04-596f-4259-9280-0507be125715_podziękowanie.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AnimalRegistry.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AnimalRegistry.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AnimalRegistry.props",
+      "PackagePath": "build\\AnimalRegistry.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AnimalRegistry.props",
+      "PackagePath": "buildMultiTargeting\\AnimalRegistry.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AnimalRegistry.props",
+      "PackagePath": "buildTransitive\\AnimalRegistry.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

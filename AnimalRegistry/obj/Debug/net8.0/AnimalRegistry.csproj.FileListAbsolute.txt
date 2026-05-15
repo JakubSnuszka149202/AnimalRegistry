@@ -1,0 +1,725 @@
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.Development.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.runtime.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.endpoints.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.exe
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.deps.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.runtimeconfig.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.pdb
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Core.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Identity.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Humanizer.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Mono.TextTemplating.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.ClientModel.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.CodeDom.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Convention.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Hosting.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Runtime.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.TypedParts.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Drawing.Common.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Memory.Data.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Runtime.Caching.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Permissions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Windows.Extensions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.AssemblyReference.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rpswa.dswa.cache.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.GeneratedMSBuildEditorConfig.editorconfig
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfoInputs.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfo.cs
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.CoreCompileInputs.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cs
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cs
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjimswa.dswa.cache.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\bundle\AnimalRegistry.styles.css
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\projectbundle\AnimalRegistry.bundle.scp.css
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.development.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\swae.build.ex.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRe.BD788DB0.Up2Date
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\refint\AnimalRegistry.dll
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.pdb
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.genruntimeconfig.cache
+\\192.168.1.202\lan-drive\Projekt nowo pobrany\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\ref\AnimalRegistry.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.Development.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.endpoints.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.runtime.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.exe
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.deps.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.runtimeconfig.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.pdb
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Core.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Identity.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Humanizer.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.ClientModel.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.CodeDom.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.AssemblyReference.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfoInputs.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfo.cs
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.CoreCompileInputs.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cs
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cs
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\bundle\AnimalRegistry.styles.css
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\projectbundle\AnimalRegistry.bundle.scp.css
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\swae.build.ex.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRe.BD788DB0.Up2Date
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\refint\AnimalRegistry.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.pdb
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.genruntimeconfig.cache
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\ref\AnimalRegistry.dll
+D:\Projekt\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.Development.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.runtime.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.endpoints.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.exe
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.deps.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.runtimeconfig.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.pdb
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Core.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Identity.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Humanizer.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.ClientModel.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.CodeDom.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.AssemblyReference.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfoInputs.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfo.cs
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.CoreCompileInputs.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cs
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cs
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\bundle\AnimalRegistry.styles.css
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\projectbundle\AnimalRegistry.bundle.scp.css
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\swae.build.ex.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRe.BD788DB0.Up2Date
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\refint\AnimalRegistry.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.pdb
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.genruntimeconfig.cache
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\ref\AnimalRegistry.dll
+D:\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\appsettings.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.runtime.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.staticwebassets.endpoints.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.exe
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.deps.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.runtimeconfig.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\AnimalRegistry.pdb
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.AssemblyReference.cache
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfoInputs.cache
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.AssemblyInfo.cs
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.csproj.CoreCompileInputs.cache
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cache
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.RazorAssemblyInfo.cs
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\bundle\AnimalRegistry.styles.css
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\scopedcss\projectbundle\AnimalRegistry.bundle.scp.css
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.AnimalRegistry.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.AnimalRegistry.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.build.AnimalRegistry.props
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AnimalRegistry.props
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AnimalRegistry.props
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRe.BD788DB0.Up2Date
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\refint\AnimalRegistry.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.pdb
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.genruntimeconfig.cache
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\ref\AnimalRegistry.dll

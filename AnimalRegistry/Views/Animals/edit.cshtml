@@ -1,0 +1,148 @@
+﻿@model AnimalRegistry.Models.Animal
+
+@{
+    ViewData["Title"] = "Editing official data";
+    
+    bool isLocked = Model.Status == AnimalStatus.Approved;
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 mx-auto" style="max-width: 900px;">
+        <div class="card-header animal-blue text-white d-flex justify-content-between align-items-center">
+            <h3 class="mb-0">
+                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 -960 960 960" width="32px" fill="#003265"><path d="M560-80v-123l221-220q9-9 20-13t22-4q12 0 23 4.5t20 13.5l37 37q8 9 12.5 20t4.5 22q0 11-4 22.5T903-300L683-80H560Zm300-263-37-37 37 37ZM620-140h38l121-122-18-19-19-18-122 121v38ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v120h-80v-80H520v-200H240v640h240v80H240Zm280-400Zm241 199-19-18 37 37-18-19Z" /></svg>
+                Edit entry: @Model.Species</h3>
+            <span class="badge bg-light text-primary">ID: @Model.Id</span>
+        </div>
+        <div class="card-body p-4">
+            
+            <form asp-action="Edit" enctype="multipart/form-data">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                
+                <input type="hidden" asp-for="Id" />
+                <input type="hidden" asp-for="OwnerId" />
+
+                <div class="row">
+                    <div class="col-md-6 border-end">
+                        <h5 class="text-primary border-bottom pb-2 mb-3">Basic data</h5>
+
+                        <div class="form-group mb-3">
+                            <label asp-for="Species" class="control-label fw-bold"></label>
+                            
+                            <input asp-for="Species" class="form-control" readonly="@(isLocked ? "readonly" : null)" />
+                            <span asp-validation-for="Species" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label asp-for="IdentificationNumber" class="control-label fw-bold"></label>
+                            
+                            <input asp-for="IdentificationNumber" class="form-control" readonly="@(isLocked ? "readonly" : null)" />
+                            <span asp-validation-for="IdentificationNumber" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label asp-for="DateOfBirth" class="control-label fw-bold"></label>
+                            
+                            <input asp-for="DateOfBirth" class="form-control" type="date"
+                                   value="@Model.DateOfBirth.ToString("yyyy-MM-dd")"
+                                   readonly="@(isLocked ? "readonly" : null)" />
+                            <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+                        </div>
+
+                       
+                        <div class="form-group mb-3 p-2 border border-danger rounded bg-light">
+                            <label asp-for="DateOfDeath" class="control-label fw-bold text-danger">Date of death (Report death)</label>
+                            <input asp-for="DateOfDeath" class="form-control border-danger" type="date"
+                                   value="@(Model.DateOfDeath.HasValue? Model.DateOfDeath.Value.ToString("yyyy-MM-dd") : "")" />
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h5 class="text-primary border-bottom pb-2 mb-3">Official information</h5>
+
+                        @* <div class="form-group mb-3">
+                            <label asp-for="CountryOfOrigin" class="fw-bold"></label>
+                            
+                            <input asp-for="CountryOfOrigin" class="form-control" readonly="@(isLocked ? "readonly" : null)" />
+                            <span asp-validation-for="CountryOfOrigin" class="text-danger"></span>
+                        </div> *@
+
+                       
+                        <div class="form-group mb-3">
+                            <label lang="en" class="fw-bold text-primary">Veterinary document / Death certificate (PDF)</label>
+                            <input type="file" lang="en" name="pdfFile" class="form-control" accept=".pdf" />
+                            @if (!string.IsNullOrEmpty(Model.VeterinaryCertificateUrl))
+                            {
+                                <small class="text-success fw-bold">✓ There is already a PDF document in the system.</small>
+                            }
+                        </div>
+
+                        @* <div class="form-group mb-3">
+                            <label asp-for="Source" class="fw-bold"></label>
+                            <select asp-for="Source" class="form-control" disabled="@(isLocked ? "disabled" : null)">
+                                <option value="Urodzenie w hodowli">Urodzenie w hodowli</option>
+                                <option value="Zakup">Zakup</option>
+                                <option value="Import">Import</option>
+                                <option value="Darowizna">Darowizna</option>
+                            </select>
+                            @if (isLocked)
+                            {
+                                <input type="hidden" asp-for="Source" />
+                            }
+                        </div> *@
+
+                        
+                        
+                        @if (User.IsInRole("Administrator") || User.IsInRole("Administrator"))
+                        {
+                            <div class="form-group mt-4 p-3 border border-warning bg-light rounded shadow-sm">
+                                <label asp-for="Status" class="fw-bold text-dark">Official's decision (Status)</label>
+                                <select asp-for="Status" class="form-control border-warning"
+                                        asp-items="Html.GetEnumSelectList<AnimalRegistry.Models.AnimalStatus>()">
+                                </select>
+                            </div>
+                        }
+                        else
+                        {
+                            <input type="hidden" asp-for="Status" />
+                            <div class="mt-4 p-3 bg-light text-muted border rounded">
+                                <i class="bi bi-info-circle"></i> Application status: <span class="badge bg-secondary">@Model.Status</span>
+                                @if (isLocked)
+                                {
+                                    <br />
+                                    <span class="badge bg-info text-dark mt-1">Basic data blocked for editing</span>
+                                }
+                            </div>
+                        }
+                    </div> 
+
+
+                    <div class="card-footer bg-white border-top text-center py-4">
+                        @if (Model.Status != AnimalStatus.Archived)
+                        {
+                            <button type="submit" class="btn btn-primary btn-lg px-5 shadow-sm">
+                                <i class="bi bi-check-circle"></i> Save changes
+                            </button>
+                        }
+                        else
+                        {
+                            <div class="alert alert-secondary d-inline-block px-4">
+                                <i class="bi bi-lock-fill"></i> Archived record - Edit blocked
+                            </div>
+                        }
+
+                        <a asp-action="Index" class="btn btn-outline-secondary btn-lg px-4 ms-2 shadow-sm">
+                            <i class="bi bi-x-circle"></i> Cancel and go back
+                        </a>
+                    </div>
+
+                </div> 
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
