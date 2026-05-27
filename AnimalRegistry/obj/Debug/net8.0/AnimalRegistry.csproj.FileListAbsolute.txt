@@ -716,10 +716,10 @@ C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\D
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AnimalRegistry.props
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AnimalRegistry.props
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.pack.json
-C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRe.BD788DB0.Up2Date
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.dll
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\refint\AnimalRegistry.dll
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.pdb
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.genruntimeconfig.cache
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\ref\AnimalRegistry.dll
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.sourcelink.json

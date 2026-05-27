@@ -21,9 +21,21 @@
                         <h5 class="text-success border-bottom pb-2 mb-3">Animal data</h5>
 
                         <div class="form-group mb-3">
+                            <label asp-for="Name" class="control-label fw-bold"></label>
+                            <input asp-for="Name" class="form-control"/>
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group mb-3">
                             <label asp-for="Species" class="control-label fw-bold"></label>
-                            <input asp-for="Species" class="form-control" placeholder="np. Border collie" />
+                            <input asp-for="Species" class="form-control" placeholder="Dog" />
                             <span asp-validation-for="Species" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label asp-for="Breed" class="control-label fw-bold"></label>
+                            <input asp-for="Breed" class="form-control" placeholder="Border collie" />
+                            <span asp-validation-for="Breed" class="text-danger"></span>
                         </div>
 
                         <div class="form-group mb-3">
@@ -42,32 +54,6 @@
                     <div class="col-md-6">
                         <h5 class="text-success border-bottom pb-2 mb-3">Official information</h5>
 
-                        @* <div class="form-group mb-3">
-                            <label asp-for="CountryOfOrigin" class="fw-bold"></label>
-                            <input asp-for="CountryOfOrigin" class="form-control" placeholder="np. Polska" />
-                            <span asp-validation-for="CountryOfOrigin" class="text-danger"></span>
-                        </div>
-
-                        <div class="form-group mb-3">
-                            <label asp-for="Source" class="fw-bold"></label>
-                            <select asp-for="Source" class="form-select">
-                                <option value="Urodzenie w hodowli">Urodzenie w hodowli</option>
-                                <option value="Zakup">Zakup</option>
-                                <option value="Import">Import</option>
-                                <option value="Darowizna">Darowizna</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group mb-3">
-                            <label asp-for="Purpose" class="fw-bold"></label>
-                            <select asp-for="Purpose" class="form-select">
-                                <option value="">-- Wybierz cel --</option>
-                                <option value="Hobbystyczny">Hobbystyczny</option>
-                                <option value="Hodowlany">Hodowlany</option>
-                                <option value="Edukacyjny">Edukacyjny</option>
-                            </select>
-                        </div> *@
-
                         
                         <div class="form-group mb-3 p-3 bg-light border rounded">
                             <label class="fw-bold text-dark"><i class="bi bi-file-earmark-pdf"></i> Attach the document (PDF)</label>
@@ -81,7 +67,7 @@
 
                 <div class="form-group text-center">
                     <button type="submit" class="btn animal-green btn-lg px-5 shadow">
-                        <i class="bi bi-send"></i> Submit an application
+                        <i class="bi bi-send"></i> Submit
                     </button>
                     <a asp-action="Index" class="btn btn-outline-secondary btn-lg px-4 ms-2">
                         Cancel

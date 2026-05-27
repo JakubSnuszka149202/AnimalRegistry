@@ -27,7 +27,9 @@ namespace AnimalRegistry.Controllers
             if (user == null) return Challenge();
 
             ViewData["CurrentSort"] = sortOrder;
+            ViewData["NamesSortParm"] = String.IsNullOrEmpty(sortOrder) ? "species_desc" : "";
             ViewData["SpeciesSortParm"] = String.IsNullOrEmpty(sortOrder) ? "species_desc" : "";
+            ViewData["BreedSortParm"] = String.IsNullOrEmpty(sortOrder) ? "species_desc" : "";
             ViewData["NumberSortParm"] = sortOrder == "Number" ? "number_desc" : "Number";
             ViewData["OwnerSortParm"] = sortOrder == "Owner" ? "owner_desc" : "Owner";
             ViewData["StatusSortParm"] = sortOrder == "Status" ? "status_desc" : "Status";

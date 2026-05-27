@@ -33,15 +33,13 @@ namespace AnimalRegistry.Models
         [Display(Name = "Identification number (Chip/Earring)")]
         public string IdentificationNumber { get; set; }
 
-        //[Required(ErrorMessage = "Kraj pochodzenia jest wymagany")]
-        //[Display(Name = "Kraj pochodzenia")]
-        //public string CountryOfOrigin { get; set; }
+        [Required(ErrorMessage = "Breed is reqired")]
+        [Display(Name = "Breed")]
+        public string Breed { get; set; }
 
-        //[Display(Name = "Źródło pochodzenia")]
-        //public string? Source { get; set; }
-
-        //[Display(Name = "Cel przetrzymywania")]
-        //public string? Purpose { get; set; }
+        
+        [Display(Name = "Name")]
+        public string Name { get; set; }
 
         [Display(Name = "PDF documentation")]
         public string? VeterinaryCertificateUrl { get; set; }

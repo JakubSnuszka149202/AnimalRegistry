@@ -13,7 +13,7 @@
             <h3 class="mb-0">
                 <i class="bi @(isArchived ? "bi-archive" : "bi-search")">
                 </i>
-                @(isArchived ? "Archival Register" : "Full data"): @Model.Species
+                @(isArchived ? "Archival Register" : "Full data"): @Model.Species, @Model.IdentificationNumber
             </h3>
             <span class="badge @(Model.Status == AnimalStatus.Approved ? "animal-green" : (isArchived ? "bg-dark" : "bg-warning text-dark")) p-2 px-3 shadow-sm">
                 Status: @Model.Status
@@ -27,20 +27,23 @@
                         <i class="bi bi-info-square"></i> Data
                     </h5>
                     <dl class="row">
+
+                        <dt class="col-sm-5">Name:</dt>
+                        <dd class="col-sm-7">@Model.Name</dd>
+
+                        <dt class="col-sm-5">Species:</dt>
+                        <dd class="col-sm-7">@Model.Species</dd>
+
+                        <dt class="col-sm-5">Breed:</dt>
+                        <dd class="col-sm-7">@Model.Breed</dd>
+
                         <dt class="col-sm-5">Identification number:</dt>
                         <dd class="col-sm-7"><code>@Model.IdentificationNumber</code></dd>
 
                         <dt class="col-sm-5">Date of birth:</dt>
                         <dd class="col-sm-7">@Model.DateOfBirth.ToShortDateString()</dd>
 
-                        @* <dt class="col-sm-5">Kraj pochodzenia:</dt>
-                        <dd class="col-sm-7">@Model.CountryOfOrigin</dd>
-
-                        <dt class="col-sm-5">Źródło pochodzenia:</dt>
-                        <dd class="col-sm-7">@Model.Source</dd>
-
-                        <dt class="col-sm-5 @(isArchived ? "" : "text-primary")">Cel przetrzymywania:</dt>
-                        <dd class="col-sm-7 fw-bold">@Model.Purpose</dd> *@
+    
 
                         <dt class="col-sm-5">Email:</dt>
                         <dd class="col-sm-7"><strong>@(Model.Owner?.UserName ?? "No data")</strong></dd>
@@ -116,25 +119,27 @@
 
             @if (isArchived)
             {
-               
-                <a asp-action="ArchivedIndex" class="btn btn-secondary px-4 shadow-sm">
-                    <i class="bi bi-arrow-left"></i> Return to Archive
-                </a>
-
-                <span class="badge bg-secondary p-3 ms-2 shadow-sm text-uppercase">
+                 <span class="badge bg-secondary p-3 ms-2 shadow-sm text-uppercase">
                     <i class="bi bi-lock-fill"></i> Archive - Editing Locked
                 </span>
+
+                <a asp-action="ArchivedIndex" class="btn btn-secondary px-4 shadow-sm">
+                    <i class="bi bi-arrow-left"></i> Back
+                </a>
+
+
             }
             else
             {
-                
-                <a asp-action="Index" class="btn btn-secondary px-4 shadow-sm">
-                    <i class="bi bi-arrow-left"></i> Back to the list
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning px-4 shadow-sm ms-2">
+                    <i class="bi bi-pencil-square"></i> Edit
                 </a>
 
-                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning px-4 shadow-sm ms-2">
-                    <i class="bi bi-pencil-square"></i> Manage / Edit
+                <a asp-action="Index" class="btn btn-secondary px-4 shadow-sm">
+                    <i class="bi bi-arrow-left"></i> Back
                 </a>
+
+
             }
         </div>
     </div>
