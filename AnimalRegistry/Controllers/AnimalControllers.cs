@@ -166,87 +166,86 @@ namespace AnimalRegistry.Controllers
 
         //  EDYCJA (POST)
         [HttpPost]
-    [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(int id, Animal animal, IFormFile? pdfFile)
-    {
-    if (id != animal.Id) return NotFound();
-
-    var original = await _context.Animals.AsNoTracking().FirstOrDefaultAsync(a => a.Id == id);
-    if (original == null) return NotFound();
-
-    var user = await _userManager.GetUserAsync(User);
-    bool isUrzednik = await _userManager.IsInRoleAsync(user, "Administrator") ||
-                      await _userManager.IsInRoleAsync(user, "Administrator");
-
-    animal.OwnerId = original.OwnerId;
-    if (!isUrzednik) animal.Status = original.Status;
-
-   if (original.Status == AnimalStatus.Approved && !isUrzednik)
-    {
-        animal.Species = original.Species;
-        animal.IdentificationNumber = original.IdentificationNumber;
-        //animal.DateOfBirth = original.DateOfBirth;
-        //animal.CountryOfOrigin = original.CountryOfOrigin;
-        //animal.Source = original.Source;
-    }
-
-    ModelState.Remove("Owner");
-    ModelState.Remove("OwnerId");
-    ModelState.Remove("History");
-
-    if (ModelState.IsValid)
-    {
-        try
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, Animal animal, IFormFile? pdfFile)
         {
-            List<string> changes = new List<string>();
 
-            if (pdfFile != null && pdfFile.Length > 0)
+            if (id != animal.Id) return NotFound();
+
+            var original = await _context.Animals.AsNoTracking().FirstOrDefaultAsync(a => a.Id == id);
+            if (original == null) return NotFound();
+
+            var user = await _userManager.GetUserAsync(User);
+            bool isUrzednik = await _userManager.IsInRoleAsync(user, "Administrator") ||
+                              await _userManager.IsInRoleAsync(user, "Administrator");
+
+            animal.OwnerId = original.OwnerId;
+            if (!isUrzednik) animal.Status = original.Status;
+
+            if (original.Status == AnimalStatus.Approved && !isUrzednik)
             {
-                animal.VeterinaryCertificateUrl = await SaveFile(pdfFile);
-                changes.Add("Updated PDF document");
+                animal.Species = original.Species;
+                animal.IdentificationNumber = original.IdentificationNumber;
+
             }
-            else
-            {
-                animal.VeterinaryCertificateUrl = original.VeterinaryCertificateUrl;
-            }
 
-            if (original.Species != animal.Species) changes.Add($"Gatunek: '{original.Species}' -> '{animal.Species}'");
-            if (original.IdentificationNumber != animal.IdentificationNumber) changes.Add($"Nr ident.: '{original.IdentificationNumber}' -> '{animal.IdentificationNumber}'");
-            if (original.DateOfBirth.Date != animal.DateOfBirth.Date) changes.Add($"Data ur.: {original.DateOfBirth.ToShortDateString()} -> {animal.DateOfBirth.ToShortDateString()}");
-            if (original.DateOfDeath != animal.DateOfDeath) changes.Add($"Data zgonu: {(original.DateOfDeath?.ToShortDateString() ?? "brak")} -> {(animal.DateOfDeath?.ToShortDateString() ?? "brak")}");
-            if (original.Status != animal.Status) changes.Add($"Status: {original.Status} -> {animal.Status}");
-            
-            //if (original.CountryOfOrigin != animal.CountryOfOrigin) changes.Add($"Kraj: '{original.CountryOfOrigin}' -> '{animal.CountryOfOrigin}'");
-            //if (original.Source != animal.Source) changes.Add($"Źródło: '{original.Source}' -> '{animal.Source}'");
+            ModelState.Remove("Owner");
+            ModelState.Remove("OwnerId");
+            ModelState.Remove("History");
 
-            if (changes.Any())
+            if (ModelState.IsValid)
             {
-                _context.Update(animal);
-                _context.AnimalHistories.Add(new AnimalHistory
+
+                try
                 {
-                    AnimalId = animal.Id,
-                    ChangeDescription = $"Edycja ({user.UserName}): " + string.Join(", ", changes),
-                    ChangeDate = DateTime.Now
-                });
-                await _context.SaveChangesAsync();
+                    List<string> changes = new List<string>();
+
+                    if (pdfFile != null && pdfFile.Length > 0)
+                    {
+                        animal.VeterinaryCertificateUrl = await SaveFile(pdfFile);
+                        changes.Add("Updated PDF document");
+                    }
+                    else
+                    {
+                        animal.VeterinaryCertificateUrl = original.VeterinaryCertificateUrl;
+                    }
+
+                    if (original.Species != animal.Species) changes.Add($"Gatunek: '{original.Species}' -> '{animal.Species}'");
+                    if (original.IdentificationNumber != animal.IdentificationNumber) changes.Add($"Nr ident.: '{original.IdentificationNumber}' -> '{animal.IdentificationNumber}'");
+                    if (original.DateOfBirth.Date != animal.DateOfBirth.Date) changes.Add($"Data ur.: {original.DateOfBirth.ToShortDateString()} -> {animal.DateOfBirth.ToShortDateString()}");
+                    if (original.DateOfDeath != animal.DateOfDeath) changes.Add($"Data zgonu: {(original.DateOfDeath?.ToShortDateString() ?? "brak")} -> {(animal.DateOfDeath?.ToShortDateString() ?? "brak")}");
+                    if (original.Status != animal.Status) changes.Add($"Status: {original.Status} -> {animal.Status}");
+
+                    _context.Entry(animal).State = EntityState.Modified;
+
+                    if (changes.Any())
+                    {
+
+                        _context.AnimalHistories.Add(new AnimalHistory
+                        {
+                            AnimalId = animal.Id,
+                            ChangeDescription = $"Edycja ({user.UserName}): " + string.Join(", ", changes),
+                            ChangeDate = DateTime.Now
+                        });
+                        await _context.SaveChangesAsync();
+                    }
+                }
+                catch (DbUpdateConcurrencyException)
+                {
+                    if (!_context.Animals.Any(e => e.Id == animal.Id)) return NotFound();
+                    else throw;
+                }
+                return RedirectToAction(nameof(Index));
             }
+            return View(animal);
         }
-        catch (DbUpdateConcurrencyException)
-        {
-            if (!_context.Animals.Any(e => e.Id == animal.Id)) return NotFound();
-            else throw;
-        }
-        return RedirectToAction(nameof(Index));
-         }
-        return View(animal);
-    }
 
         // ARCHIWIZACJA
         public async Task<IActionResult> Archive(int id)
         {
             var user = await _userManager.GetUserAsync(User);
             bool isUrzednik = await _userManager.IsInRoleAsync(user, "Administrator") ||
-                              await _userManager.IsInRoleAsync(user, "Administrator");
+                              await _userManager.IsInRoleAsync(user, "Employee");
 
             if (!isUrzednik) return Forbid();
 

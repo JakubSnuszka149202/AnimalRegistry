@@ -723,3 +723,4 @@ C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\D
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.genruntimeconfig.cache
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\ref\AnimalRegistry.dll
 C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\AnimalRegistry.sourcelink.json
+C:\Users\Kuba\Desktop\Projekt-do-sprawdzenia\AnimalRegistry\AnimalRegistry\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

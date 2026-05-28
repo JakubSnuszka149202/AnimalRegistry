@@ -3,32 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\views\\animals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\views\\animals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\views\\animals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\views\\animals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\controllers\\animalcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\controllers\\animalcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\views\\animals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\views\\animals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\views\\animals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\views\\animals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\views\\animals\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\views\\animals\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|c:\\users\\kuba\\desktop\\projekt-do-sprawdzenia\\animalregistry\\animalregistry\\controllers\\animalcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A28C505-571A-4174-8EBA-EA82C0A07FB9}|AnimalRegistry\\AnimalRegistry.csproj|solutionrelative:animalregistry\\controllers\\animalcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,92 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Animal.cs",
               "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Models\\Animal.cs",
               "RelativeDocumentMoniker": "AnimalRegistry\\Models\\Animal.cs",
               "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Models\\Animal.cs",
               "RelativeToolTip": "AnimalRegistry\\Models\\Animal.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCkAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T17:14:37.176Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\details.cshtml",
-              "RelativeDocumentMoniker": "AnimalRegistry\\Views\\Animals\\details.cshtml",
-              "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\details.cshtml*",
-              "RelativeToolTip": "AnimalRegistry\\Views\\Animals\\details.cshtml*",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-26T14:16:17.093Z",
+              "WhenOpened": "2026-05-26T17:14:37.176Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "edit.cshtml",
               "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\edit.cshtml",
               "RelativeDocumentMoniker": "AnimalRegistry\\Views\\Animals\\edit.cshtml",
               "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\edit.cshtml",
               "RelativeToolTip": "AnimalRegistry\\Views\\Animals\\edit.cshtml",
-              "ViewState": "AgIAAHgAAAAAAAAAAAAAAIMAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-26T14:12:34.891Z"
+              "WhenOpened": "2026-05-26T14:12:34.891Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\Index.cshtml",
-              "RelativeDocumentMoniker": "AnimalRegistry\\Views\\Animals\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\Index.cshtml",
-              "RelativeToolTip": "AnimalRegistry\\Views\\Animals\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-26T12:57:20.676Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Dashboard.cshtml",
-              "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\Dashboard.cshtml",
-              "RelativeDocumentMoniker": "AnimalRegistry\\Views\\Animals\\Dashboard.cshtml",
-              "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\Dashboard.cshtml",
-              "RelativeToolTip": "AnimalRegistry\\Views\\Animals\\Dashboard.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-26T12:47:12.72Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "AnimalControllers.cs",
               "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Controllers\\AnimalControllers.cs",
               "RelativeDocumentMoniker": "AnimalRegistry\\Controllers\\AnimalControllers.cs",
-              "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Controllers\\AnimalControllers.cs",
-              "RelativeToolTip": "AnimalRegistry\\Controllers\\AnimalControllers.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB0AAAAbAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Controllers\\AnimalControllers.cs*",
+              "RelativeToolTip": "AnimalRegistry\\Controllers\\AnimalControllers.cs*",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAwPUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T12:29:30.648Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\create.cshtml",
-              "RelativeDocumentMoniker": "AnimalRegistry\\Views\\Animals\\create.cshtml",
-              "ToolTip": "C:\\Users\\Kuba\\Desktop\\Projekt-do-sprawdzenia\\AnimalRegistry\\AnimalRegistry\\Views\\Animals\\create.cshtml",
-              "RelativeToolTip": "AnimalRegistry\\Views\\Animals\\create.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAEUAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T22:17:29.097Z",
+              "WhenOpened": "2026-05-26T12:29:30.648Z",
               "EditorCaption": ""
             }
           ]

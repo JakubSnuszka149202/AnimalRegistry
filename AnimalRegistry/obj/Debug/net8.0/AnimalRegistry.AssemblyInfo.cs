@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AnimalRegistry")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f74101ba7d74674de874fa79a081f3f849089e8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f6bdc772f8c6a106b391087ff55d9884983f66c")]
 [assembly: System.Reflection.AssemblyProductAttribute("AnimalRegistry")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AnimalRegistry")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
